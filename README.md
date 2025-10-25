@@ -1,7 +1,7 @@
 #  Primeira Stack com AWS CloudFormation
 
 Este projeto foi desenvolvido como parte do desafio **“Implementando sua Primeira Stack com AWS CloudFormation”**.  
-O objetivo é praticar a automação de infraestrutura em nuvem utilizando **Infraestrutura como Código (IaC)**.
+O objetivo é praticar a automação de infraestrutura em nuvem utilizando Infraestrutura como Código (IaC).
 
 ---
 
@@ -85,7 +85,7 @@ Outputs:
   WebPageURL:
     Description: "URL do site hospedado"
     Value: !Sub "http://${MyEC2Instance.PublicDnsName}"
-
+```
 
 ---
 
@@ -96,5 +96,7 @@ Outputs:
 
 ---
 
+## Autora  
 
-
+**Karoline Alves**  
+Entusiasta em tecnologia, robótica e computação em nuvem.
